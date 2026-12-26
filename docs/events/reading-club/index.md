@@ -4,12 +4,13 @@ icon: lucide/calendar
 
 # Reading Club
 
-Week of December 7th:  Pages 64-65, [Version Control](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A862%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D)
+Week of December 14th:  Pages 154-157, [Art and Algorithms](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A1921%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D) and
+ [Programming and Play](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A1949%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D)
 
-Week of December 14th: Reading will be announced soon
+Week of January 4th: Reading will be announced soon
 
 We're making our way through the [Big Book of Computational Pedagogy](../../resources/big-book-of-computing-pedagogy.md).
-The book makes it easy to jump around, and 
+The book makes it easy to jump around, and doesn't require that you have read the earlier chapters of the book. Please join us, everyone is welcome even if you just want to listen in!
 
 ## Reading Club Section 1
 - Wk 1 (August 10th) Going over the Table of Contents and Finding Highlights
@@ -31,3 +32,5 @@ The book makes it easy to jump around, and
 - wk 14 (November 9th) (pg 10-14) "Concept Maps" and "Vela Concepts" 
 - wk 15 (November 16th) (pg 34-37) "Culturally Relevant Pedagogy", and "Learning Through Making"
 - wk 16 (November 30th) (pg 90-93) "Worked Examples", and "Live Coding" 
+- wk 17 (December 7th) (pg 64-65) "[Version Control](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A862%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D)"
+- wk 18 (December 14th) (pg 154-157) "[Art and Algorithms](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A1921%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D)" and "[Programming and Play](https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf#%5B%7B%22num%22%3A1949%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D)"
